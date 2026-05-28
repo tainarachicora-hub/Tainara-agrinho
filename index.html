@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <div class="logo">
+                <i class="fa-solid fa-seedling"></i> Eco<span>Agro</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#dicas">Dicas</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content container">
+            <h2>Cultivando o Futuro com Respeito à Natureza</h2>
+            <p>A agricultura sustentável equilibra a produção de alimentos com a preservação ambiental, garantindo recursos para as próximas gerações.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="container section-padding">
+        <h2 class="section-title">Os Três Pilares da Sustentabilidade</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <i class="fa-solid fa-hand-holding-heart card-icon"></i>
+                <h3>Social</h3>
+                <p>Garantir a segurança alimentar, valorizar o trabalho no campo e promover a equidade social nas comunidades agrícolas.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-earth-americas card-icon"></i>
+                <h3>Ambiental</h3>
+                <p>Preservar a biodiversidade, otimizar o uso da água, proteger o solo e reduzir a pegada de carbono no cultivo.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-chart-line card-icon"></i>
+                <h3>Econômico</h3>
+                <p>Criar modelos de negócios agrícolas viáveis, eficientes e lucrativos a longo prazo, sem esgotar os recursos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" class="info-section">
+        <div class="container info-grid">
+            <div class="info-text">
+                <h2>Práticas que Mudam o Mundo</h2>
+                <p>Pequenas e grandes ações fazem a diferença na transição para o manejo sustentável. Clique no botão abaixo para ver ideias práticas de implementação:</p>
+                <button id="btn-dica" class="btn">Gerar Dica Sustentável</button>
+                <div id="caixa-dica" class="dica-box">
+                    <p><em>Clique no botão para receber uma dica!</em></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container section-padding">
+        <h2 class="section-title">Fale Conosco</h2>
+        <div class="form-container">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required placeholder="seuemail@exemplo.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" rows="5" required placeholder="Como podemos ajudar você com a agricultura sustentável?"></textarea>
+                </div>
+                <button type="submit" class="btn btn-full">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Desenvolvido com foco no futuro do planeta.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
